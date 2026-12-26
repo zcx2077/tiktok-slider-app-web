@@ -55,11 +55,13 @@
 - [抖音七神纯算](https://github.com/zcx2077/douyin-qishen-pure-python)
 - [抖音滑块 App / Web](https://github.com/zcx2077/douyin-slider-app-web)
 - [TikTok App 签名套件（纯 Python）](https://github.com/zcx2077/TikTok-App-Signature-Suite-Pure-Python)
+- [航空航司爬虫](https://github.com/zcx2077/airline-flight-data-crawler)
 - [回到主页](https://github.com/zcx2077/zcx2077)
 
 ## 技术交流
 
 - QQ：**262076739**（备注 GitHub）
+- Telegram：[bibilabu4399](https://t.me/bibilabu4399)
 - 可以聊：TikTok 滑块 App 1233 / H5 1128 链路、`captchaBody` 结构、缺口识别、行为参数、Web 签名与补环境、失败码排查
 - 不公开：核心实现代码、密钥、环境样本、可直接复用的成品
 
@@ -124,11 +126,13 @@
 - [Douyin Qishen pure Python](https://github.com/zcx2077/douyin-qishen-pure-python)
 - [Douyin slider App / Web](https://github.com/zcx2077/douyin-slider-app-web)
 - [TikTok App Signature Suite (pure Python)](https://github.com/zcx2077/TikTok-App-Signature-Suite-Pure-Python)
+- [Airline flight data crawler](https://github.com/zcx2077/airline-flight-data-crawler)
 - [Back to profile](https://github.com/zcx2077/zcx2077)
 
 ### Technical exchange
 
 - QQ: **262076739** (just mention GitHub)
+- Telegram: [bibilabu4399](https://t.me/bibilabu4399)
 - Happy to discuss: TikTok slider App 1233 / H5 1128 flows, `captchaBody` structure, gap detection, behavior parameters, Web signing and environment patching, failure code analysis
 - Not shared: core implementation code, keys, environment samples, or ready-to-use end products
 
