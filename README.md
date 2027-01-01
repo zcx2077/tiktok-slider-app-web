@@ -58,7 +58,7 @@
 - [腾讯验证码纯协议与点选识别](https://github.com/zcx2077/tencent-captcha-pure-protocol)
 - [抖音七神纯算](https://github.com/zcx2077/douyin-qishen-pure-python)
 - [抖音滑块 App / Web](https://github.com/zcx2077/douyin-slider-app-web)
-- [TikTok App 签名套件（纯 Python）](https://github.com/zcx2077/TikTok-App-Signature-Suite-Pure-Python)
+- [TikTok Android 六神 / App 签名套件（纯 Python）](https://github.com/zcx2077/TikTok-App-Signature-Suite-Pure-Python)
 - [航空航司爬虫](https://github.com/zcx2077/airline-flight-data-crawler)
 - [回到主页](https://github.com/zcx2077/zcx2077)
 
@@ -133,7 +133,7 @@
 - [Tencent CAPTCHA pure protocol & click recognition](https://github.com/zcx2077/tencent-captcha-pure-protocol)
 - [Douyin Qishen pure Python](https://github.com/zcx2077/douyin-qishen-pure-python)
 - [Douyin slider App / Web](https://github.com/zcx2077/douyin-slider-app-web)
-- [TikTok App Signature Suite (pure Python)](https://github.com/zcx2077/TikTok-App-Signature-Suite-Pure-Python)
+- [TikTok Android six-header signing / App Signature Suite (pure Python)](https://github.com/zcx2077/TikTok-App-Signature-Suite-Pure-Python)
 - [Airline flight data crawler](https://github.com/zcx2077/airline-flight-data-crawler)
 - [Back to profile](https://github.com/zcx2077/zcx2077)
 
